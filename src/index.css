@@ -2,61 +2,43 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
+/* Claude's Exact Design System - Minimal & Clean */
 
 @layer base {
   :root {
-    /* Clean, professional base colors inspired by Anthropic */
-    --background: 0 0% 99%;
-    --foreground: 0 0% 17%;
+    /* Claude's exact color palette */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 10%;
 
     --card: 0 0% 100%;
-    --card-foreground: 0 0% 17%;
+    --card-foreground: 0 0% 10%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 17%;
+    --popover-foreground: 0 0% 10%;
 
-    /* Anthropic-inspired navy primary */
-    --primary: 233 47% 13%;
-    --primary-foreground: 0 0% 98%;
+    /* Claude's primary (charcoal) */
+    --primary: 0 0% 10%;
+    --primary-foreground: 0 0% 100%;
 
-    /* Sophisticated secondary */
-    --secondary: 220 13% 95%;
-    --secondary-foreground: 233 47% 13%;
+    /* Light gray background */
+    --secondary: 0 0% 98%;
+    --secondary-foreground: 0 0% 10%;
 
-    /* Subtle muted tones */
-    --muted: 220 13% 96%;
-    --muted-foreground: 0 0% 45%;
+    /* Muted grays */
+    --muted: 0 0% 96%;
+    --muted-foreground: 220 9% 46%;
 
-    /* MSU forest green accent */
-    --accent: 158 76% 19%;
-    --accent-foreground: 0 0% 98%;
-
-    /* Copper/orange accent for warmth */
-    --copper: 18 87% 45%;
-    --copper-foreground: 0 0% 98%;
+    /* Claude's signature orange */
+    --accent: 22 93% 53%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84% 60%;
-    --destructive-foreground: 0 0% 98%;
+    --destructive-foreground: 0 0% 100%;
 
-    /* Clean borders */
+    /* Minimal borders */
     --border: 220 13% 91%;
-    --input: 220 13% 94%;
-    --ring: 233 47% 13%;
-
-    /* Professional gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(233 47% 13%), hsl(233 47% 18%));
-    --gradient-accent: linear-gradient(135deg, hsl(158 76% 19%), hsl(158 76% 24%));
-    --gradient-copper: linear-gradient(135deg, hsl(18 87% 45%), hsl(18 87% 50%));
-    --gradient-hero: linear-gradient(135deg, hsl(233 47% 13%) 0%, hsl(158 76% 19%) 50%, hsl(18 87% 45%) 100%);
-
-    /* Professional shadows */
-    --shadow-subtle: 0 1px 3px 0 hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
-    --shadow-medium: 0 4px 6px -1px hsl(0 0% 0% / 0.1), 0 2px 4px -2px hsl(0 0% 0% / 0.1);
-    --shadow-large: 0 10px 15px -3px hsl(0 0% 0% / 0.1), 0 4px 6px -4px hsl(0 0% 0% / 0.1);
-    --shadow-glow: 0 0 40px hsl(233 47% 13% / 0.15);
+    --input: 220 13% 91%;
+    --ring: 22 93% 53%;
 
     --radius: 0.75rem;
 
@@ -78,42 +60,25 @@ All colors MUST be HSL.
   }
 
   .dark {
-    --background: 233 47% 7%;
-    --foreground: 0 0% 98%;
-
-    --card: 233 47% 8%;
-    --card-foreground: 0 0% 98%;
-
-    --popover: 233 47% 8%;
-    --popover-foreground: 0 0% 98%;
-
-    --primary: 0 0% 98%;
-    --primary-foreground: 233 47% 13%;
-
-    --secondary: 233 20% 15%;
-    --secondary-foreground: 0 0% 98%;
-
-    --muted: 233 20% 15%;
-    --muted-foreground: 0 0% 65%;
-
-    --accent: 158 76% 24%;
-    --accent-foreground: 0 0% 98%;
-
-    --copper: 18 87% 50%;
-    --copper-foreground: 0 0% 98%;
-
+    --background: 0 0% 5%;
+    --foreground: 0 0% 95%;
+    --card: 0 0% 7%;
+    --card-foreground: 0 0% 95%;
+    --popover: 0 0% 7%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 0 0% 95%;
+    --primary-foreground: 0 0% 10%;
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 0 0% 10%;
+    --muted-foreground: 220 9% 65%;
+    --accent: 22 93% 53%;
+    --accent-foreground: 0 0% 100%;
     --destructive: 0 62% 50%;
-    --destructive-foreground: 0 0% 98%;
-
-    --border: 233 20% 15%;
-    --input: 233 20% 15%;
-    --ring: 0 0% 98%;
-
-    /* Dark mode gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(233 47% 13%), hsl(233 47% 18%));
-    --gradient-accent: linear-gradient(135deg, hsl(158 76% 24%), hsl(158 76% 29%));
-    --gradient-copper: linear-gradient(135deg, hsl(18 87% 50%), hsl(18 87% 55%));
-    --gradient-hero: linear-gradient(135deg, hsl(233 47% 13%) 0%, hsl(158 76% 24%) 50%, hsl(18 87% 50%) 100%);
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 22 93% 53%;
   }
 }
 
