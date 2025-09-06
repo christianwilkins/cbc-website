@@ -2,61 +2,66 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Claude's Exact Design System - Minimal & Clean */
+/* Claude's Interface Design System - Warm & Animated */
 
 @layer base {
   :root {
-    /* Claude's exact color palette */
-    --background: 0 0% 100%;
-    --foreground: 0 0% 10%;
+    /* Claude's warm color palette */
+    --background: 43 45% 99%;       /* Warm off-white #FEFDFB */
+    --foreground: 0 0% 10%;         /* Charcoal #1A1A1A */
 
-    --card: 0 0% 100%;
+    --card: 0 0% 100%;              /* Clean white */
     --card-foreground: 0 0% 10%;
 
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 10%;
 
-    /* Claude's primary (charcoal) */
+    /* Primary charcoal */
     --primary: 0 0% 10%;
     --primary-foreground: 0 0% 100%;
 
-    /* Light gray background */
-    --secondary: 0 0% 98%;
+    /* Warm cream background */
+    --secondary: 41 44% 98%;        /* Light cream #FAF9F7 */
     --secondary-foreground: 0 0% 10%;
 
-    /* Muted grays */
-    --muted: 0 0% 96%;
-    --muted-foreground: 220 9% 46%;
+    /* Warm muted tones */
+    --muted: 38 33% 97%;            /* Very light warm */
+    --muted-foreground: 220 9% 42%; /* Warm gray #6B7280 */
 
     /* Claude's signature orange */
-    --accent: 22 93% 53%;
+    --accent: 22 93% 53%;           /* Orange #F97316 */
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    /* Minimal borders */
-    --border: 220 13% 91%;
-    --input: 220 13% 91%;
+    /* Warm borders */
+    --border: 32 24% 91%;           /* Light warm gray #E8E5E1 */
+    --input: 32 24% 91%;
     --ring: 22 93% 53%;
 
     --radius: 0.75rem;
 
-    --sidebar-background: 0 0% 98%;
+    /* Claude-style gradients */
+    --gradient-warm: linear-gradient(135deg, hsl(43 45% 99%) 0%, hsl(41 44% 98%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(22 93% 53%) 0%, hsl(25 95% 48%) 100%);
+    --gradient-mesh: radial-gradient(circle at 20% 80%, hsl(43 45% 99%) 0%, transparent 50%), 
+                     radial-gradient(circle at 80% 20%, hsl(22 93% 53% / 0.1) 0%, transparent 50%),
+                     radial-gradient(circle at 40% 40%, hsl(41 44% 98%) 0%, transparent 50%);
 
+    /* Claude-style shadows */
+    --shadow-soft: 0 4px 6px -1px hsl(0 0% 0% / 0.1), 0 2px 4px -1px hsl(0 0% 0% / 0.06);
+    --shadow-medium: 0 10px 15px -3px hsl(0 0% 0% / 0.1), 0 4px 6px -2px hsl(0 0% 0% / 0.05);
+    --shadow-glow: 0 0 0 1px hsl(22 93% 53% / 0.1), 0 4px 8px hsl(22 93% 53% / 0.15);
+
+    --sidebar-background: 41 44% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
-
     --sidebar-primary: 240 5.9% 10%;
-
     --sidebar-primary-foreground: 0 0% 98%;
-
     --sidebar-accent: 240 4.8% 95.9%;
-
     --sidebar-accent-foreground: 240 5.9% 10%;
-
-    --sidebar-border: 220 13% 91%;
-
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-border: 32 24% 91%;
+    --sidebar-ring: 22 93% 53%;
   }
 
   .dark {
@@ -89,5 +94,117 @@
 
   body {
     @apply bg-background text-foreground;
+    background: var(--gradient-mesh);
+    min-height: 100vh;
+  }
+
+  /* Claude-style animations */
+  .animate-fade-up {
+    animation: fade-up 0.6s ease-out;
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-float-delayed {
+    animation: float 6s ease-in-out infinite;
+    animation-delay: 2s;
+  }
+
+  .animate-pulse-soft {
+    animation: pulse-soft 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px) rotate(0deg);
+    }
+    50% {
+      transform: translateY(-20px) rotate(3deg);
+    }
+  }
+
+  @keyframes pulse-soft {
+    0%, 100% {
+      opacity: 0.1;
+    }
+    50% {
+      opacity: 0.2;
+    }
+  }
+
+  /* Claude-style interactive elements */
+  .claude-card {
+    @apply bg-card border border-border rounded-xl shadow-soft transition-all duration-300;
+  }
+
+  .claude-card:hover {
+    @apply shadow-medium;
+    transform: translateY(-2px);
+  }
+
+  .claude-button-primary {
+    @apply bg-gradient-accent text-accent-foreground hover:shadow-glow;
+    background: var(--gradient-accent);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .claude-button-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-glow);
+  }
+
+  .claude-button-secondary {
+    @apply bg-card border border-border hover:bg-secondary;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .claude-button-secondary:hover {
+    transform: translateY(-1px);
+  }
+
+  /* Floating background elements */
+  .bg-element {
+    position: absolute;
+    border-radius: 50%;
+    background: var(--gradient-accent);
+    opacity: 0.05;
+    animation: float 8s ease-in-out infinite;
+  }
+
+  .bg-element-1 {
+    width: 300px;
+    height: 300px;
+    top: 10%;
+    left: 10%;
+    animation-delay: 0s;
+  }
+
+  .bg-element-2 {
+    width: 200px;
+    height: 200px;
+    top: 60%;
+    right: 15%;
+    animation-delay: 3s;
+  }
+
+  .bg-element-3 {
+    width: 150px;
+    height: 150px;
+    bottom: 20%;
+    left: 60%;
+    animation-delay: 6s;
   }
 }
