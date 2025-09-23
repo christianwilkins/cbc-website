@@ -6,53 +6,53 @@
 
 @layer base {
   :root {
-    /* Claude's warm color palette */
-    --background: 43 45% 99%;       /* Warm off-white #FEFDFB */
-    --foreground: 0 0% 10%;         /* Charcoal #1A1A1A */
+    /* Anthropic's exact color palette */
+    --background: 40 32% 95%;       /* Pampas: #F4F3EE */
+    --foreground: 0 0% 0%;          /* Black #000000 */
 
-    --card: 0 0% 100%;              /* Clean white */
-    --card-foreground: 0 0% 10%;
+    --card: 0 0% 100%;              /* White #FFFFFF */
+    --card-foreground: 0 0% 0%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 10%;
+    --popover-foreground: 0 0% 0%;
 
-    /* Primary charcoal */
-    --primary: 0 0% 10%;
+    /* Crail primary brand color */
+    --primary: 14 53% 49%;          /* Crail: #C15F3C */
     --primary-foreground: 0 0% 100%;
 
-    /* Warm cream background */
-    --secondary: 41 44% 98%;        /* Light cream #FAF9F7 */
-    --secondary-foreground: 0 0% 10%;
+    /* Cloudy neutral background */
+    --secondary: 42 6% 68%;         /* Cloudy: #B1ADA1 */
+    --secondary-foreground: 0 0% 0%;
 
-    /* Warm muted tones */
-    --muted: 38 33% 97%;            /* Very light warm */
-    --muted-foreground: 220 9% 42%; /* Warm gray #6B7280 */
+    /* Extended warm palette tones */
+    --muted: 40 32% 95%;            /* Pampas */
+    --muted-foreground: 42 6% 68%;  /* Cloudy */
 
-    /* Claude's signature orange */
-    --accent: 22 93% 53%;           /* Orange #F97316 */
+    /* Crail accent */
+    --accent: 14 53% 49%;           /* Crail: #C15F3C */
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    /* Warm borders */
-    --border: 32 24% 91%;           /* Light warm gray #E8E5E1 */
-    --input: 32 24% 91%;
-    --ring: 22 93% 53%;
+    /* Warm borders using extended palette */
+    --border: 37 15% 87%;           /* Light warm gray from extended palette */
+    --input: 37 15% 87%;
+    --ring: 14 53% 49%;
 
     --radius: 0.75rem;
 
-    /* Claude-style gradients */
-    --gradient-warm: linear-gradient(135deg, hsl(43 45% 99%) 0%, hsl(41 44% 98%) 100%);
-    --gradient-accent: linear-gradient(135deg, hsl(22 93% 53%) 0%, hsl(25 95% 48%) 100%);
-    --gradient-mesh: radial-gradient(circle at 20% 80%, hsl(43 45% 99%) 0%, transparent 50%), 
-                     radial-gradient(circle at 80% 20%, hsl(22 93% 53% / 0.1) 0%, transparent 50%),
-                     radial-gradient(circle at 40% 40%, hsl(41 44% 98%) 0%, transparent 50%);
+    /* Anthropic-style gradients using Crail and extended palette */
+    --gradient-warm: linear-gradient(135deg, hsl(40 32% 95%) 0%, hsl(37 15% 87%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(14 53% 49%) 0%, hsl(16 60% 45%) 100%);
+    --gradient-mesh: radial-gradient(circle at 20% 80%, hsl(40 32% 95%) 0%, transparent 50%), 
+                     radial-gradient(circle at 80% 20%, hsl(14 53% 49% / 0.08) 0%, transparent 50%),
+                     radial-gradient(circle at 40% 40%, hsl(37 15% 87%) 0%, transparent 50%);
 
-    /* Claude-style shadows */
+    /* Anthropic-style shadows using Crail */
     --shadow-soft: 0 4px 6px -1px hsl(0 0% 0% / 0.1), 0 2px 4px -1px hsl(0 0% 0% / 0.06);
     --shadow-medium: 0 10px 15px -3px hsl(0 0% 0% / 0.1), 0 4px 6px -2px hsl(0 0% 0% / 0.05);
-    --shadow-glow: 0 0 0 1px hsl(22 93% 53% / 0.1), 0 4px 8px hsl(22 93% 53% / 0.15);
+    --shadow-glow: 0 0 0 1px hsl(14 53% 49% / 0.1), 0 4px 8px hsl(14 53% 49% / 0.15);
 
     --sidebar-background: 41 44% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;

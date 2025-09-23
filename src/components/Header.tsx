@@ -13,7 +13,7 @@ const Header = () => {
         
         <nav className="flex items-center gap-4 animate-fade-up">
           <Button variant="ghost" size="sm" asChild className="transition-all duration-300 hover:scale-105">
-            <a href="https://discord.gg/3ev5sVWB" target="_blank" rel="noopener noreferrer">
+            <a href="https://discord.gg/heUpNAYszg" target="_blank" rel="noopener noreferrer">
               Discord
             </a>
           </Button>

@@ -23,7 +23,7 @@ const Hero = () => {
 
         <div className="flex flex-col sm:flex-row gap-6 justify-center animate-fade-up" style={{animationDelay: '0.4s'}}>
           <Button variant="accent" size="lg" asChild className="hover:scale-105 shadow-glow">
-            <a href="https://discord.gg/3ev5sVWB" target="_blank" rel="noopener noreferrer">
+            <a href="https://discord.gg/heUpNAYszg" target="_blank" rel="noopener noreferrer">
               Discord
             </a>
           </Button>

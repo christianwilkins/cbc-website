@@ -11,7 +11,7 @@ const Connect = () => {
             <h3 className="text-lg font-medium text-foreground mb-4">Discord</h3>
             <p className="text-muted-foreground mb-6">Join our community discussions</p>
             <Button variant="outline" size="lg" className="w-full hover:scale-105" asChild>
-              <a href="https://discord.gg/3ev5sVWB" target="_blank" rel="noopener noreferrer">
+              <a href="https://discord.gg/heUpNAYszg" target="_blank" rel="noopener noreferrer">
                 Join Discord
               </a>
             </Button>
